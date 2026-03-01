@@ -48,7 +48,7 @@ public class Tarefa {
     @Override
     public String toString() {
         String status = this.concluida ? "CONCLUÌDA" : "PENDENTE";
-        return String.format("[%s Título: %s, Criada em: %s", status, titulo, descricao, dataCriacao.toLocalDate());
+        return String.format("[%s] Título: %s, Descrição: %s, Criada em: %s", status, titulo, descricao, dataCriacao.toLocalDate());
 
     }
 
